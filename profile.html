@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student registration</title>
+</head>
+<body>
+    <h1>student registration portal</h1>
+    <p>review the available course in the table below, then complete the registration form
+    </p>
+    <h2>Available courses</h2>
+    <table border="1" width=100%>
+        <caption>
+            computer science department courses - A.Y. 2026
+        </caption>
+        <tr>
+            <th rowspan="2">course code</th>
+            <th rowspan="2">course name</th>
+            <th colspan="2">schedule</th>
+        </tr>
+        <tr>
+            <th>day</th>
+            <th>time</th>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>intoduction to programming</td>
+            <td>mon-fri</td>
+            <td>9:00 to 10:00</td>
+        <tr>
+            <td>CS101</td>
+            <td>cumputer programming</td>
+            <td>mon-fri</td>
+            <td>10:00 to 12:00</td>
+        </tr>
+        </tr>
+               <tr>
+            <td>CS101</td>
+            <td>lunch break</td>
+            <td>mon-fri</td>
+            <td>12:00 to 1:00pm</td>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>infprmation management</td>
+            <td rowspan="2">tue & thu</td>
+            <td>1:00pm to 2:00pm</td>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>DSA</td>
+            <td>2:00pm to 4:00pm</td>
+        </tr>
+    </table>
+    <form action="./submitted.html" method="post">
+        <fieldset>
+            <legend>
+                <h2>registration form</h2>
+            </legend>
+            <label for="name">Full name:</label>
+            <br/>
+            <input 
+            id="name" 
+            name="name" 
+            type="text" 
+            placeholder="Enter you're whole name">
+            <br />
+            <label for="name">email:</label>
+            <br />
+            <input id="email" name="email" type="email" placeholder="Enter you're email">
+            <p>Year level:</p>
+            <input type="radio" name="Year" id="value" value="1st year" required/>
+            <label for="first">first year</label>
+            <br/>
+            <input type="radio" name="Year" id="second" value="2nd year"/>
+            <label for="second">second year</label>
+            <br/>
+            <input type="radio" name="Year" id="third" value="3rd year" />
+            <label for="third">third year</label>
+            <br/>
+            <input type="radio" name="Year" id="fourth" value="4th year"/>
+            <label for="fourth">fourth year</label>
+            <br/>
+
+            <p>Prefer Study Method</p>
+            <input type="checkbox"  id="online" name="mode" value="online">
+            <label for="online">online</label>
+            <br/>
+            <input type="checkbox"  id="onsite" name="mode" value="onsite">
+            <label for="onsite">onsite</label>
+            <br/>
+
+            <label for="course">select course</label>
+            <select name="course" id="course">
+                <option value="">choose value</option>
+                <option value="cS101"> CS101 - intoduction to programming</option>
+                <option value="cS101"> CS101 - cumputer programming</option>
+                <option value="cS101"> CS101 - lunch break</option>
+                <option value="cS101"> CS101 - DSA</option>
+            </select>
+            <br/>
+            <label for="comments">Additional Note</label>
+            <br>
+            <textarea name="comments" id="comments" rows="4" cols="40" placeholder="Enter complain"></textarea>
+            <br>
+
+            <button type="submit">Finish</button>
+            <button type="reset">re fill-up</button>
+        </fieldset>
+    </form>
+</body>
+</html>
